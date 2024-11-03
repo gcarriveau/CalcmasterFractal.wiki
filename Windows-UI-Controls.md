@@ -1,4 +1,4 @@
-/ [Home](../) / Windows UI Controls
+/ [Home](https://github.com/gcarriveau/CalcmasterFractal/wiki) / Windows UI Controls
 
 # User Interface Guide
 
