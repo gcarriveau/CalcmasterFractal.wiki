@@ -1,2 +1,3 @@
 ## Table of Contents
-1. [Windows UI Controls](Windows-UI-Controls)
+1. [Gallery](Gallery)
+1. [User Interface Guide](User-Interface-Guide)
